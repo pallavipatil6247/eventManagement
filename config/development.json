@@ -1,0 +1,19 @@
+{
+    "PORT":3000,
+    "DATABASE": {
+    "DB_HOST": "localhost",
+    "DB_NAME": "onlineassessment",
+    "DB_USER": "root",
+    "DB_PASS": "Pallavi5689#",
+    "DB_DIALECT": "mysql",
+    "DB_PORT": 3306,
+    "POOL": {
+      "MAX": 15,
+      "MIN": 5,
+      "ACQUIRE": 60000,
+      "IDLE": 10000
+    },
+    "RETRY": 5
+  },
+   "JWT_SECRET": "MY_TOP_SECRET_FOR_DECODE_JWT"
+}
